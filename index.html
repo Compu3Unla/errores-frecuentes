@@ -1,14 +1,19 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Errores frecuentes</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap');
+    </style>
 </head>
+
 <body>
 
     <header> <!-- lo primero que se les ocurra para poner acá --> </header>
-    
+
     <main>
         <!-- SISTEMA PARA NOMBRAR ERRORES
             1. La inicial de la persona que escribe el error
@@ -31,23 +36,41 @@
         <section id="explicaciones">
             <article id="a2300"> <!-- cuando tienen uno nuevo lo linkean a la lista -->
                 <h3>Error A2300: medidas fijas en el diseño</h3>
-                <p>El uso de medidas fijas en píxeles para definir anchos, altos, márgenes o rellenos genera limitaciones en el comportamiento del diseño cuando la página se visualiza en pantallas de distintos tamaños. Estas medidas deberían utilizarse solo en casos puntuales y realmente necesarios. En la mayoría de las situaciones, los elementos deben tomar su tamaño a partir de la sumatoria de los elementos dentro de la caja.</p>
-                <p>Cuando se trabaja con medidas fijas, el diseño puede funcionar correctamente en el monitor donde fue construido, pero presentar problemas al aplicar flex, al adaptar el sitio a dispositivos móviles o al visualizarlo en pantallas más pequeñas. Esto puede provocar desbordes, aparición de scroll horizontal y rupturas en el diseño.</p>
-                <p>En particular, no es recomendable asignar alturas fijas a etiquetas estructurantes como main, ni utilizar valores en píxeles para ajustar visualmente posiciones mediante márgenes o paddings. Estos ajustes milimétricos suelen indicar que se está intentando forzar el diseño en lugar de resolverlo mediante las herramientas de maquetación, como las propiedades de flex.</p>
-                <p>Es importante considerar que la propiedad height no siempre responde de forma adecuada a porcentajes, ya que la altura de la página depende del contenido. En estos casos, puede utilizarse vh, que representa un porcentaje de la altura del dispositivo y permite un comportamiento más adaptable según la pantalla.</p>
-                <p>Priorizar medidas relativas favorece una maquetación más flexible, coherente y preparada para instancias de responsive. Se recomienda priorizar el uso de medidas relativas, como porcentajes para los anchos (%) y unidades vinculadas al tamaño del dispositivo, como vh (viewport height).</p>
-                <img src="img/memes-ejemplos/a2300.jpeg" alt="Meme de un gatito encerrado en una caja, ejemplificando lo que puede suceder cuando se utilizan medidas fijas para diseñar">
+                <p>El uso de medidas fijas en píxeles para definir anchos, altos, márgenes o rellenos genera
+                    limitaciones en el comportamiento del diseño cuando la página se visualiza en pantallas de distintos
+                    tamaños. Estas medidas deberían utilizarse solo en casos puntuales y realmente necesarios. En la
+                    mayoría de las situaciones, los elementos deben tomar su tamaño a partir de la sumatoria de los
+                    elementos dentro de la caja.</p>
+                <p>Cuando se trabaja con medidas fijas, el diseño puede funcionar correctamente en el monitor donde fue
+                    construido, pero presentar problemas al aplicar flex, al adaptar el sitio a dispositivos móviles o
+                    al visualizarlo en pantallas más pequeñas. Esto puede provocar desbordes, aparición de scroll
+                    horizontal y rupturas en el diseño.</p>
+                <p>En particular, no es recomendable asignar alturas fijas a etiquetas estructurantes como main, ni
+                    utilizar valores en píxeles para ajustar visualmente posiciones mediante márgenes o paddings. Estos
+                    ajustes milimétricos suelen indicar que se está intentando forzar el diseño en lugar de resolverlo
+                    mediante las herramientas de maquetación, como las propiedades de flex.</p>
+                <p>Es importante considerar que la propiedad height no siempre responde de forma adecuada a porcentajes,
+                    ya que la altura de la página depende del contenido. En estos casos, puede utilizarse vh, que
+                    representa un porcentaje de la altura del dispositivo y permite un comportamiento más adaptable
+                    según la pantalla.</p>
+                <p>Priorizar medidas relativas favorece una maquetación más flexible, coherente y preparada para
+                    instancias de responsive. Se recomienda priorizar el uso de medidas relativas, como porcentajes para
+                    los anchos (%) y unidades vinculadas al tamaño del dispositivo, como vh (viewport height).</p>
+                <img src="img/memes-ejemplos/a2300.jpeg"
+                    alt="Meme de un gatito encerrado en una caja, ejemplificando lo que puede suceder cuando se utilizan medidas fijas para diseñar">
             </article>
 
             <article id="error2"> <!-- cuando tienen uno nuevo lo linkean a la lista -->
                 <h3>Error 1: título</h3>
-                <p>Explicación del error lorem impsum</p> <!-- escriban como quieran el error, podemos rescatar los que ya existen en correcciones viejas -->
+                <p>Explicación del error lorem impsum</p>
+                <!-- escriban como quieran el error, podemos rescatar los que ya existen en correcciones viejas -->
                 <img src="" alt=""> <!-- un meme o imagen de referencia -->
             </article>
 
             <article id="error3"> <!-- cuando tienen uno nuevo lo linkean a la lista -->
                 <h3>Error 1: título</h3>
-                <p>Explicación del error lorem impsum</p> <!-- escriban como quieran el error, podemos rescatar los que ya existen en correcciones viejas -->
+                <p>Explicación del error lorem impsum</p>
+                <!-- escriban como quieran el error, podemos rescatar los que ya existen en correcciones viejas -->
                 <img src="" alt=""> <!-- un meme o imagen de referencia -->
             </article>
 
@@ -61,4 +84,5 @@
         <p>Actualizado en mayo de 2026</p>
     </footer>
 </body>
+
 </html>
