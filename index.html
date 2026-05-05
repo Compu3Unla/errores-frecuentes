@@ -22,17 +22,21 @@
         <section id="lista-de-errores">
             <h2>Errores</h2>
             <nav>
-                <a href="#error1">Error 1</a>
+                <a href="#a2300">Error A2301</a>
                 <a href="#error2">Error 2</a>
                 <a href="#error3">Error 3</a>
             </nav>
         </section>
 
         <section id="explicaciones">
-            <article id="error1"> <!-- cuando tienen uno nuevo lo linkean a la lista -->
-                <h3>Error 1: título</h3>
-                <p>Explicación del error lorem impsum</p> <!-- escriban como quieran el error, podemos rescatar los que ya existen en correcciones viejas -->
-                <img src="" alt=""> <!-- un meme o imagen de referencia -->
+            <article id="a2300"> <!-- cuando tienen uno nuevo lo linkean a la lista -->
+                <h3>Error A2300: medidas fijas en el diseño</h3>
+                <p>El uso de medidas fijas en píxeles para definir anchos, altos, márgenes o rellenos genera limitaciones en el comportamiento del diseño cuando la página se visualiza en pantallas de distintos tamaños. Estas medidas deberían utilizarse solo en casos puntuales y realmente necesarios. En la mayoría de las situaciones, los elementos deben tomar su tamaño a partir de la sumatoria de los elementos dentro de la caja.</p>
+                <p>Cuando se trabaja con medidas fijas, el diseño puede funcionar correctamente en el monitor donde fue construido, pero presentar problemas al aplicar flex, al adaptar el sitio a dispositivos móviles o al visualizarlo en pantallas más pequeñas. Esto puede provocar desbordes, aparición de scroll horizontal y rupturas en el diseño.</p>
+                <p>En particular, no es recomendable asignar alturas fijas a etiquetas estructurantes como main, ni utilizar valores en píxeles para ajustar visualmente posiciones mediante márgenes o paddings. Estos ajustes milimétricos suelen indicar que se está intentando forzar el diseño en lugar de resolverlo mediante las herramientas de maquetación, como las propiedades de flex.</p>
+                <p>Es importante considerar que la propiedad height no siempre responde de forma adecuada a porcentajes, ya que la altura de la página depende del contenido. En estos casos, puede utilizarse vh, que representa un porcentaje de la altura del dispositivo y permite un comportamiento más adaptable según la pantalla.</p>
+                <p>Priorizar medidas relativas favorece una maquetación más flexible, coherente y preparada para instancias de responsive. Se recomienda priorizar el uso de medidas relativas, como porcentajes para los anchos (%) y unidades vinculadas al tamaño del dispositivo, como vh (viewport height).</p>
+                <img src="img/memes-ejemplos/a2300.jpeg" alt="Meme de un gatito encerrado en una caja, ejemplificando lo que puede suceder cuando se utilizan medidas fijas para diseñar">
             </article>
 
             <article id="error2"> <!-- cuando tienen uno nuevo lo linkean a la lista -->
